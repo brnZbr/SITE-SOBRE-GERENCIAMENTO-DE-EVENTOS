@@ -9,4 +9,4 @@
 - Página de ediçao de conta,permitindo o usuario mudar a sua foto de perfil,o nome,e o email.
 - Páginas utilizando bootstrap,css,js,sql,php.
 - Páginas responsivas
-
+- As imagens são inseridas manualmente no banco de dados,no caso a do dashboard publico.
